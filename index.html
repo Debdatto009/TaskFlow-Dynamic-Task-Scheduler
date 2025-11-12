@@ -19,7 +19,7 @@
             <p>Plan your day with style</p>
         </header>
 
-        <!-- Form for adding new tasks -->
+        
         <form id="task-form" class="task-form">
             <div class="form-grid">
                 <!-- Task description input -->
@@ -28,43 +28,42 @@
                     <input type="text" id="task-input" placeholder="e.g., Finish project report" required>
                 </div>
                 
-                <!-- Date input -->
+                
                 <div class="input-group">
                     <label for="task-date">When?</label>
                     <input type="date" id="task-date" required>
                 </div>
                 
-                <!-- Start Time input -->
+              
                 <div class="input-group">
                     <label for="task-start-time">Start Time</label>
                     <input type="time" id="task-start-time" required>
                 </div>
                 
-                <!-- End Time input -->
+                
                 <div class="input-group">
                     <label for="task-end-time">End Time</label>
                     <input type="time" id="task-end-time" required>
                 </div>
             </div>
             
-            <!-- Add task button -->
+            
             <button type="submit" class="add-task-btn" aria-label="Add new task">
                 <span>+</span> Add Task
             </button>
         </form>
 
-        <!-- Container for the list of tasks -->
+       
         <section class="task-list-section">
             <h2>Your Tasks</h2>
             <div id="task-list-container">
-                <!-- Tasks will be dynamically injected here by script.js -->
+               
             </div>
         </section>
 
     </main>
 
-    <!-- Link to the external JavaScript file -->
-    <!-- 'defer' ensures script runs after HTML is parsed -->
+  
     <script src="script.js" defer></script>
 </body>
 </html>
